@@ -46,9 +46,9 @@ More are on the way.
 
 Built by IJ. Trained in human-centered design, with a background in HR, talent, and employee relations.
 
-- Newsletter: **My Agent Said** (add link)
+- Newsletter: [My Agent Said](https://myagentsaid.substack.com/)
 - LinkedIn: [linkedin.com/in/ijeomaofonagoro](https://linkedin.com/in/ijeomaofonagoro)
-
+  
 ## Contributing
 
 Ideas and corrections are welcome. Open an issue and describe the HR task and where AI helped or fell short.
